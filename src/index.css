@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --black: #0a0a0a;
+    --dark-surface: #141414;
+    --gold: #c9a24d;
+    --gold-hover: #dfba63;
+    --gold-light-accent: #a88332;
+    --gold-accessible: #8c6a1f;
+    --gold-tint: rgba(201, 162, 77, 0.25);
+    --ivory: #f7f6f2;
+    --paper: #ffffff;
+    --ink: #0a0a0a;
+    --muted-ink: #262626;
+    --hairline: rgba(10, 10, 10, 0.12);
+  }
+
+  html {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-weight: 400;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-accessible);
+}
+
+.editorial-kicker::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background-color: var(--gold);
+}
+
+.editorial-kicker-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.editorial-kicker-light::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background-color: var(--gold);
+}

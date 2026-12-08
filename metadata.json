@@ -1,0 +1,8 @@
+{
+  "name": "Remix Mireon Group ",
+  "description": "A sophisticated, editorial-style web platform for literary, film, and television rights management, featuring a bespoke, refined aesthetic identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
